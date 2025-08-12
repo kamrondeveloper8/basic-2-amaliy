@@ -1,0 +1,14 @@
+C:\Users\User\basic-ketmaket\2-amaliy\bin\Debug\net9.0\2-amaliy.exe
+C:\Users\User\basic-ketmaket\2-amaliy\bin\Debug\net9.0\2-amaliy.deps.json
+C:\Users\User\basic-ketmaket\2-amaliy\bin\Debug\net9.0\2-amaliy.runtimeconfig.json
+C:\Users\User\basic-ketmaket\2-amaliy\bin\Debug\net9.0\2-amaliy.dll
+C:\Users\User\basic-ketmaket\2-amaliy\bin\Debug\net9.0\2-amaliy.pdb
+C:\Users\User\basic-ketmaket\2-amaliy\obj\Debug\net9.0\2-amaliy.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\basic-ketmaket\2-amaliy\obj\Debug\net9.0\2-amaliy.AssemblyInfoInputs.cache
+C:\Users\User\basic-ketmaket\2-amaliy\obj\Debug\net9.0\2-amaliy.AssemblyInfo.cs
+C:\Users\User\basic-ketmaket\2-amaliy\obj\Debug\net9.0\2-amaliy.csproj.CoreCompileInputs.cache
+C:\Users\User\basic-ketmaket\2-amaliy\obj\Debug\net9.0\2-amaliy.dll
+C:\Users\User\basic-ketmaket\2-amaliy\obj\Debug\net9.0\refint\2-amaliy.dll
+C:\Users\User\basic-ketmaket\2-amaliy\obj\Debug\net9.0\2-amaliy.pdb
+C:\Users\User\basic-ketmaket\2-amaliy\obj\Debug\net9.0\2-amaliy.genruntimeconfig.cache
+C:\Users\User\basic-ketmaket\2-amaliy\obj\Debug\net9.0\ref\2-amaliy.dll
